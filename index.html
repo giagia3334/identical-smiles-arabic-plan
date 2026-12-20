@@ -11,6 +11,7 @@
 <style>
 /* Layout: one long client presentation, each section a "slide" band; brand colors from identicalsmiles.com */
 :root{
+  color-scheme:light;
   --brand:#006494;      /* deep blue */
   --brand-ink:#004a6e;
   --sky:#319FDD;
@@ -25,12 +26,6 @@
   --on-brand-muted:#C6EBFF;
   --font:"Roboto Flex",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --brand:#0A5A82;--brand-ink:#07405e;--sky:#5BB6EA;--sun:#FDCC0D;--ink:#ECEFF3;--muted:#A3ADB8;
-  --bg:#0F151B;--soft:#161F27;--pale:#13293A;--line:#26323D;--on-brand:#FFFFFF;--on-brand-muted:#C6EBFF;color-scheme:dark}}
-:root[data-theme="dark"]{
-  --brand:#0A5A82;--brand-ink:#07405e;--sky:#5BB6EA;--sun:#FDCC0D;--ink:#ECEFF3;--muted:#A3ADB8;
-  --bg:#0F151B;--soft:#161F27;--pale:#13293A;--line:#26323D;--on-brand:#FFFFFF;--on-brand-muted:#C6EBFF;color-scheme:dark}
 
 *{box-sizing:border-box}
 body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.55}
@@ -62,8 +57,6 @@ h2{font-size:clamp(28px,4vw,42px)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:8px}
 .stat .big{font-size:clamp(34px,4.5vw,48px);font-weight:700;color:var(--brand);line-height:1}
-:root[data-theme="dark"] .stat .big{color:var(--sky)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stat .big{color:var(--sky)}}
 .stat p{color:var(--muted)}
 .compare{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:760px}
 .cmp-title{font-size:16px;color:var(--muted)}
